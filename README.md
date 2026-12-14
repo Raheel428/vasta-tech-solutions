@@ -1,2 +1,2 @@
 # vasta-tech-solutions
-A Java sales sytsem for products, services, purchases and refunds with JUnit tests.
+A Java sales system for products, services, purchases and refunds with JUnit tests.
